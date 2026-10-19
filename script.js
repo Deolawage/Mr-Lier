@@ -14,6 +14,8 @@ btn.style.fontSize = "15px";
 btn.id = 'drag-button';
  container.appendChild(btn);
 
+
+ //getRandomColor Logic.
 btn.addEventListener("click", (e) => {
 e.preventDefault();
 if (hasDragged) return;
