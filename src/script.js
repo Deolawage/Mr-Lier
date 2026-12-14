@@ -84,3 +84,5 @@ btn.addEventListener('pointerup', (e) => {
   isDragging = false;
   btn.releasePointerCapture(e.pointerId);
 });
+
+export { getRandomColor, getRandomColorValue };
