@@ -1,15 +1,7 @@
 
 
  //getRandomColor Logic.
-btn.addEventListener("click", (e) => {
-e.preventDefault();
-if (hasDragged) return;
-btn.style.color = getRandomColor();
-btn.style.backgroundColor = getRandomColor();
 
-console.log(getRandomColor());
-
-});
  
 
 function getRandomColorValue(){
