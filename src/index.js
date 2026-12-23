@@ -1,5 +1,5 @@
 //index.js
 
 import "./style.css";
-import './dom.js';
+import './modules/dom.js';
 

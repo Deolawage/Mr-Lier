@@ -31,7 +31,7 @@ e.preventDefault();
 
 const wasDragged = dragState.getHasDragged();
   dragState.resetHasDragged();
-  
+
 if (wasDragged) {
     return;
 }
@@ -43,8 +43,4 @@ btn.style.backgroundColor = randomColor;
 console.log(randomColor);
 
 });
-
-
-
-
 

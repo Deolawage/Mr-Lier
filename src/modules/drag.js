@@ -33,8 +33,8 @@ export function enableDrag(btn) {
 
 
 function handleDragMove(e) {
-  if (!isDragging) return;
   
+  if (!isDragging) return;
   const dx = e.clientX - startX;
     const dy = e.clientY - startY;
 
